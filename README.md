@@ -1,9 +1,9 @@
 # About Me:
-- I did my B.S. + M. Eng. at Virginia Tech (Go Hokies!).
-- I have lots of experience working with Python, having managed an internship project, various research projects and other projects in the language.
-- My fields of interest are in Data Science, Machine Learning, Data Visualization and Human-Computer Interaction.
-- You can find my research, hackathon and other projects in my pinned repositories.
-- Feel free to contact me through LinkedIn or through my email.
+- 🎓 **Education:** B.S. and M.Eng. graduate from Virginia Tech (Go Hokies! 🦃).
+- 🐍 **Python Development:** Tons of experience developing Python-based solutions across an internship, academic research, and personal projects. Used Apache Spark to explore millions of tweets for insights on factors that lead to virality, improved the accuracy and speed of a protein-cell model, and created an automated scraper with spaCy to analyze firmware vendors for various security requirements.
+- 🔬 **Research Interests:** Passionate about exploring the intersection of Data Science, Machine Learning, Data Visualization, and Human-Computer Interaction (HCI). Particularly interested in building data-driven solutions that make complex information more accessible and actionable.
+- 🚀 **Featured Projects:** Check out my pinned repositories for a showcase of my work and projects I was involved in, including a Unity package that abstracts geolocation data for real world XR devices, a Python cell-protein model to understand how protein signals shape cell growth and a browser extension that allows users to track the educational value of the content they watch on YouTube.
+- 🤝 **Let's Connect:** Interested in collaborating or just want to chat? Feel free to reach out through LinkedIn or email.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=spreadshirt&logoColor=white)](https://linkedin.com/in/rajarshi-tummala) 
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:trajarshi@outlook.com)
